@@ -1,3 +1,7 @@
+src-git kenzo https://github.com/kenzok8/openwrt-packages
+src-git small https://github.com/kenzok8/small
+src-git cfcert https://github.com/xiaoqi2020/luci-app-cfcert
+src-git kenzok8full https://github.com/kenzok8/small-package
 src-git packages https://git.openwrt.org/feed/packages.git
 src-git luci https://git.openwrt.org/project/luci.git
 src-git routing https://git.openwrt.org/feed/routing.git
